@@ -25,7 +25,6 @@
 | --- | --- |
 | 2026-11-15 | 发起了 [LeagueAkari/LeagueAkari #556](https://github.com/LeagueAkari/LeagueAkari/pull/556) |
 | 2026-11-15 | 更新了 [lizhouai/LeagueAkari](https://github.com/lizhouai/LeagueAkari) |
-| 2026-11-11 | 更新了 [lizhouai/multi-agent-practice](https://github.com/lizhouai/multi-agent-practice) |
 <!--RECENT_ACTIVITY:END-->
 
 <sub>公开活动自动更新 · 日期按北京时间显示</sub>
